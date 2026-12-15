@@ -1,56 +1,133 @@
-# Laura's Curious Codes 🔎💜
+Laura’s Curious Codes 🔎💜
 
-**Where curiosity meets code, one little mystery at a time.**
+Where curiosity meets code, one little mystery at a time.
 
-Welcome! I'm Laura, a curious creator exploring software development, quality assurance, and interactive web design through hands-on projects.
+About Me
 
-My background is in healthcare administration, where accuracy, documentation, privacy, and understanding people's needs are important. I'm bringing those experiences into technology while learning to build, test, troubleshoot, and improve software.
+Curious mind. Detail detective. Creative thinker.
 
-🕵️ Featured Project — The Bug Detective Agency
+I’m Laura, a curious, creative and detail-oriented professional with a background in healthcare operations and behavioral health.
 
-🎮 [Play The Bug Detective Agency](https://llappwork-ctrl.github.io/bug-detective-agency/)
+My experience in structured observation, data collection, electronic records, process documentation and end-user software training has provided a foundation for my growing interest in technology.
 
-🔎 [Explore The Bug Detective Agency's source code](https://github.com/llappwork-ctrl/bug-detective-agency)
+I’m exploring software quality assurance, artificial intelligence, web development and digital product design through hands-on projects, independent learning and AI-assisted collaboration.
 
-The Bug Detective Agency is already playable, with a cozy, quirky, detective-noir-inspired point-and-click mystery that I am building as a hands-on coding and QA learning project. Explore the interactive office and garden, discover evidence records, and uncover Mr. Pickles among the begonias. The game continues to grow through small changes and browser testing.
+💜 Our Bridgeway Journey
 
-Meet Mabel Quibble, an eccentric witness with purple hair, oversized glasses, an enormous canvas bag, and an extraordinary talent for finding clues nobody asked her to find.
+An independent family-centered web application that I founded and designed.
 
-The current story connects two cases.
+My contributions include:
 
-- **Case #000 — The Missing Garden Gnome** is the archived investigation into Mr. Pickles’s disappearance. Its original recorded status remains SOLVED.
-- **Case #001 — The Curious Case of the Mixed-Up Records** is the active, unsolved investigation. Players collect records and compare conflicting plant-delivery information.
+* Product vision and ownership.
+* User experience and interface design.
+* Requirements analysis.
+* Workflow and information organization.
+* Manual functional and acceptance testing.
+* AI-assisted development coordination.
+* Documentation and release decisions.
 
-Alongside the story, I practice investigating intentional software bugs and real development defects. The QA section now documents investigations including The Case of the Wandering Colors. Further write-ups will grow as supporting evidence is recovered.
+Bridgeway remains a private development project.
 
-## 🧪 My Learning Lab
+🕵️ The Bug Detective Agency
 
-I'm practicing:
+A cozy, quirky point-and-click mystery game that combines interactive storytelling with practical software testing and debugging.
 
-- Python and web development fundamentals
-- HTML, CSS, and JavaScript
-- Manual QA and exploratory testing
-- Writing and understanding test cases
-- Debugging and regression testing
-- Git, GitHub, and VS Code
-- Software design, usability, and accessibility concepts
+* Play The Bug Detective Agency
+* Explore the source code
 
-## 🛠️ How I Build and Learn
+Meet Mabel Quibble, an eccentric witness with purple hair, oversized glasses, an enormous canvas bag and an extraordinary talent for finding clues nobody asked her to find.
 
-I use AI-assisted development tools as learning partners while gradually taking on more coding myself.
+Current investigations
 
-My goal isn't just to make something work. I want to understand **how it works, why it works, how to test it, and what happens when it breaks.**
+* Case #000 — The Missing Garden Gnome: Archived, solved.
+* Case #001 — The Curious Case of the Mixed-Up Records: Active investigation.
 
-My portfolio distinguishes what I personally designed, investigated, corrected, and tested from AI diagnosis, implementation, and reported checks. For example, Codex identified the Evidence Board record mismatch; I made guided corrections, committed the fix, and confirmed that the board worked.
+🧪 Professional Skills & Learning Lab
 
-## 🔎 QA Case Studies
+Software Quality Assurance
 
-[Explore my QA case studies](qa-case-studies/README.md) and the [complete 21-entry investigation log](qa-case-studies/investigation-log.md). The collection includes intentional challenges, real development defects, and unresolved leads. Each write-up identifies my contribution, AI assistance, and available verification evidence.
+* Manual, functional and exploratory testing
+* Acceptance and negative testing
+* Defect investigation and documentation
+* Expected-versus-actual behavior
+* Confirmation testing
 
-## 🌱 What's Next?
+Product & Creative Design
 
-My QA section now includes 11 case studies and a log of 21 recovered investigations and leads. Next I will review the write-ups, recover missing evidence, and add documented retests as I perform them. A later test will be dated as new evidence.
+* Requirements analysis
+* User workflows
+* Interface design
+* Information architecture
+* Interactive storytelling
 
-The game will continue growing alongside these investigations, design experiments, and coding lessons.
+AI Collaboration
 
-**Curiosity encouraged. Bugs investigated. Begonias under suspicion.** 🌸
+* Prompt development
+* AI output evaluation
+* Instruction review
+* Human oversight and approval
+* AI-assisted development coordination
+
+Technical Tools & Foundations
+
+* VS Code
+* Chrome DevTools
+* Git and GitHub
+* HTML and CSS
+* Introductory JavaScript and Python
+* VMware — guided setup and foundational virtualization experience
+
+🎓 Assessments & Professional Development
+
+* Science of Apps — Software QA Testing: 87%
+* Science of Apps — AI Output Quality Assurance: Gold
+* Introductory Python coursework completed through Udemy
+* Claude AI coursework — in progress
+* ISTQB Foundation preparation — ongoing
+
+🔎 QA Case Studies
+
+Explore my documented software investigations, including intentional challenges, real development defects and unresolved leads.
+
+* QA Case Studies
+* Investigation Log
+
+My portfolio distinguishes between independent accomplishments, guided practice, AI-assisted contributions and available verification evidence.
+
+🛠️ How I Build and Learn
+
+I use AI-assisted development tools as learning partners while gradually developing my own technical skills.
+
+My goal isn’t just to make something work. I want to understand how it works, why it works, how to test it, and what happens when it breaks.
+🐍 The Nope Rope
+
+Another private technology project that provides opportunities to explore unfamiliar technical concepts, experiment with tools and continue developing my understanding of software systems.
+
+The project remains private, but the knowledge and skills I develop along the way are part of my ongoing technical journey.
+
+🐧 Exploring Technical Environments
+
+My curiosity extends beyond web development into understanding the environments in which software operates.
+
+Areas I’m exploring include:
+
+* Linux and operating system fundamentals
+* VMware and virtual machine environments
+* Command-line fundamentals
+* Networking concepts
+* Databases and SQL
+* APIs and application architecture
+* Software security and privacy fundamentals
+* Development environments and configuration
+* AI-assisted technical workflows
+
+Some of these areas involve guided hands-on practice, while others are part of my developing conceptual understanding. My goal is to gradually build confidence and independence through practical experience.
+🌿 Beyond the Code
+
+I enjoy creative projects, gaming, fantasy and mystery fiction, independent learning and peaceful natural environments.
+
+Curiosity keeps me exploring, and creativity gives me new things to investigate.
+
+⸻
+
+Curiosity encouraged. Bugs investigated. Begonias under suspicion. 🌸
